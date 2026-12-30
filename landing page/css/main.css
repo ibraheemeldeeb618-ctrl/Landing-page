@@ -1,0 +1,524 @@
+:root {
+  --main-color: #1576d6;
+  --main-radius: 8px;
+  --text-color: #25292c;
+  --main-margin: 50px 3rem;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Barlow", sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+   /* ____________________Header____________________ */
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  margin-bottom: 20px;
+}
+
+.logo {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.logo i {
+  transform: rotate(321deg);
+  color: var(--main-color);
+}
+
+.links-list {
+  display: flex;
+  gap: 48px;
+}
+
+.links-list li a {
+  color: var(--text-color);
+}
+
+.btn {
+  border: 1px solid;
+  padding: 10px 18px;
+  border-radius: 6px;
+}
+
+.main-btn {
+  background-color: var(--main-color);
+  color: #fff;
+  border-color: var(--main-color);
+}
+
+.primary-btn {
+  border-color: var(--main-color);
+  color: var(--main-color);
+  margin-right: 8px;
+}
+
+/* ____________________Hero Section____________________ */
+
+
+.hero{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 1240px;
+  min-height: 500px;
+  background-image: url(../assets/bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  z-index: 1;
+  gap: 20px;
+  text-align: center;
+}
+
+.layer-hero{
+  width: 100%;
+  height: 100%;
+  background-color: #0000004D;
+  position: absolute;
+}
+
+/* ___________________Search Form_____________________ */
+
+
+ .search-form {
+  width: 80%;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: var(--main-radius);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: absolute;
+  bottom: -20px;
+  box-shadow: 0 4px 37px 0 #00000026;
+}
+
+.search-form div {
+  flex-grow: 1;
+  display: flex;
+  gap: 5px;
+  background-color: #f2f2f2;
+  padding: 11px 12px;
+  border-radius: 4px;
+}
+.search-form div i {
+  color: #6c757d;
+}
+.search-form div input {
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.alert {
+  margin: var(--main-margin);
+  background-color: #f4c123;
+  padding: 20px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  border-radius: var(--main-radius);
+}
+
+  /* _________________Alert________________ */
+
+.alert a {
+  color: var(--main-color);
+}
+
+  /* ____________________Benefits____________________ */  
+
+.reason{
+  font-size: 28px;
+  font-weight: 600;
+  margin: var(--main-margin);
+}
+
+.benefits{
+  display: flex;
+  justify-content: center;
+  margin: var(--main-margin);
+  gap: 178px;
+}
+
+  /* ____________________Places____________________ */
+
+
+.places{
+  margin: var(--main-margin);
+}
+
+.title{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 30px;
+}
+
+.images{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.journey{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.picture{
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+    /* ____________________Trips____________________ */
+
+.get{
+  margin: 0px 50px;
+  margin-bottom: 24px; /*over space here*/
+} 
+
+.order{
+  width: 25rem;
+  height: 17.5rem;
+  background-color:  #0000004D;
+  border-radius: var(--main-radius);
+  position: absolute;
+}
+
+.trips{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: var(--main-margin);
+  gap: 20px;
+}
+
+.trip{
+  width: 25rem;
+  height: 17.5rem;
+  border-radius: var(--main-radius);
+}
+
+.trip.one{
+  background-image: url(../assets/sydeny.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.trip.two{
+  background-image: url(../assets/uk.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.trip.three{
+  background-image: url(../assets/green\ mountains.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.info{
+  display: flex;
+  flex-direction: column;
+  color: white;
+  padding: 158px 20px 20px 20px;
+  gap: 10px;
+}
+
+    /* ____________________Hotels____________________ */
+
+.pop{
+  margin: 0px 50px;
+  margin-bottom: 20px;
+}
+
+.hotels{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.inforamations{
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /*gap forgentten here*/
+}
+
+.hotel img{
+  width: 18.75rem;
+  height: 18.75rem;
+  border-radius: var(--main-radius);
+  margin-bottom: 14px;
+}
+
+   /* ____________________Interests____________________ */
+
+ 
+  .to {
+  font-size: 28px;
+  margin: var(--main-margin);
+}
+
+.interests {
+  width: 77.5rem;  
+  height: 510px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-left: 100px;
+}
+
+.things {
+  width: 300px;  
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.tour {
+  width: 100%;
+  height: 50%;
+}
+
+.tour.one {
+  background-image: url(../assets/cruises.svg);
+}
+
+.tour.two {
+  background-image: url(../assets/museum.svg);
+}
+
+.beach {
+  width: 33.06%;  
+  height: 100%;
+  background-image: url(../assets/bridge.svg);
+}
+
+.islands {
+  width: 37.9%;  
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.island {
+  width: 100%;
+  height: 50%;
+  background-image: url(../assets/island.svg);
+}
+
+.hobbies {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  gap: 30px;
+}
+
+.resturant {
+  width: 40.4%;  
+  height: 100%;
+  background-image: url(../assets/food.svg);
+}
+
+.sport {
+  width: 53.2%;  
+  height: 100%;
+  background-image: url(../assets/hiking.svg);
+}
+
+.tour, .beach, .island, .resturant, .sport {
+  display: flex;
+  align-items: flex-end;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  font-size: 28px;
+  border-radius: var(--main-radius);
+  padding: 0px 0px 30px 30px;
+}
+
+   /* ____________________Details____________________ */
+
+.foot{
+  font-size: 28px;
+  margin: var(--main-margin);
+}
+
+.details{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 280px;
+}
+
+.shape{
+  padding-left: 20px;
+  margin-bottom: 29px;
+}
+
+.words h4{
+  font-size: 37.66px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.words p{
+  text-align: center;
+}
+
+/* hasn't finished yet */
+
+    /* ____________________Application____________________ */
+
+.app{
+  width: 77.5rem;
+  height: 17.5rem;
+  background-color: #0000004D;
+  margin: 100px;
+  z-index: 100;
+}
+
+.download{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background-image: url(../assets/indonesia.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: var(--main-radius);
+  padding-left: 60px;    
+  gap: 24px;             
+}
+
+.download h2 {
+  color: white;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.download button {
+  color: white;
+  background-color: #2f80ed; 
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+   /* ____________________Footer____________________ */
+
+.explore{
+  display: flex;
+  flex-direction: column;
+  background-color: #F6F3EF;
+  text-align: center;
+  padding-top: 18px;
+  gap: 16px;
+}
+
+.explore h2{
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.explore p{
+  color: #1576D6;
+}
+
+footer{
+  width: 100%;
+  height: 31.875rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #F6F3EF;
+  padding: 0px 100px 0px 100px;
+}
+
+.columns{
+  display: flex;
+  gap: 175px;
+}
+
+.footer{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.plane{
+  display: flex;
+}
+
+.footer i{
+  transform: rotate(321deg);
+  color: var(--main-color);
+}
+
+.column{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.column h4{
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.end{
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 210px 10px 0px;
+}
+
+footer p{
+  color: #6C757D;
+}
+
